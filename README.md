@@ -1,6 +1,5 @@
 ## 💻 DAIKO IWS (2020.02 ~ 2023.02) | 인프라 엔지니어
 ### 1.  서버 구축 및 시스템 운영
-
 🗓 **주요 업무** : 
  - Windows Server 운영 (Active Directory, GPO, DNS, IIS, 메일서버, 방화벽, SMB, TCP/IP 구성)
  - Linux 운영 (SSH, FTP, 방화벽, TCP/IP 구성)
@@ -14,7 +13,6 @@
  - IT 기술 지원 및 사용자 문제 해결을 통해 모니터링 체계 구축을 통한 장애 대응 효율 향상
 ---
 ### 2. Active Directory 및 GPO 최적화
-   
 🎨 **주요 업무** : 
  - Active Directory 사용자 계정 관리
  - GPO 정책 설정 변경
@@ -104,10 +102,9 @@
  - WAF 정책 설정 및 예외 처리 운영을 통한 웹 서비스 보안 강화
  - IP 기반 접근제어 정책 적용 및 보안 정책 준수
  - WAF, L4, WAS, DB로 구성된 서비스 아키텍처 운영 경험 보유
-💻 링네트 (2026.08 ~ 재직 중) | 클라우드·IDC 엔지니어
-
+   
+## 💻 링네트 (2026.08 ~ 재직 중) | 클라우드·IDC 엔지니어
 ### 1. 클라우드 인프라 구축 및 운영 관리
-
 🔧 **주요 업무** :
  - Microsoft Azure 클라우드 VM 생성 및 운영 관리
  - OCI(Oracle Cloud Infrastructure) VM 생성 및 운영 관리
@@ -124,7 +121,6 @@
  - Azure 및 OCI 환경의 네트워크 구성과 운영 정책 관리를 통한 안정적인 서비스 환경 유지
 
 ### 2. Kubernetes 및 컨테이너 인프라 운영
-
 ⚙️ **주요 업무** :
  - Azure Kubernetes Service(AKS) 환경 운영 및 관리
  - Kubernetes Namespace 생성 및 관리
@@ -142,9 +138,7 @@
  - Kubernetes 기반 컨테이너 운영 환경에 대한 실무 경험 확보
 
 ### 3. 네트워크 및 보안 인프라 운영
-
 🌐 **주요 업무** :
-
  - Azure Front Door(AFD) 설정 및 운영 관리
  - NSG(Network Security Group) 기반 네트워크 접근 제어 정책 관리
  - OCI VCN 및 Subnet 네트워크 구성 및 보안 정책 관리
@@ -163,7 +157,6 @@
 ### 4. IDC 인프라 및 서버 운영 관리
 
 🏢 **주요 업무** :
-
  - 약 400대 규모의 IDC 서버 및 장비 운영 관리
  - IDC 서버 이전 작업 및 장비 이전 지원
  - 서버 CPU, Memory, Disk 등 시스템 자원 및 상태 모니터링
