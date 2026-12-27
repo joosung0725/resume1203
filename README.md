@@ -1,5 +1,5 @@
 ## 💻 DAIKO IWS (2020.02 ~ 2023.02) | 인프라 엔지니어
-### 1.  서버 구축 및 시스템 운영
+### 1.  서버 구축 및 시스템 운영ㅇ
 🗓 **주요 업무** : 
  - Windows Server 운영 (Active Directory, GPO, DNS, IIS, 메일서버, 방화벽, SMB, TCP/IP 구성)
  - Linux 운영 (SSH, FTP, 방화벽, TCP/IP 구성)
